@@ -1,4 +1,4 @@
-# Creating Levels/Maps
+# Creating Levels or Maps
 The [Tiled level editor](http://www.mapeditor.org) is used to create levels in Zeta. Please download this first, before reading this page. Not all features of Tiled are supported in Zeta (e.g. non-orthographic maps), as this engine is designed to be insanely fast. Here is a list of supported features and uses.
 
 ## Tiles and Tilesets
